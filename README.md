@@ -8,6 +8,6 @@ For example: `https://cdn.jsdelivr.net/gh/alex-peek/demo-site-images@main/landsc
 
 | Folder | Business |
 |---|---|
-| `landscaping/ss-landscaping/` | S & S Landscaping Service LLC (Bernville, PA) |
+| `landscaping/ss-landscaping/` | S&S Landscaping Service LLC (Bernville, PA) |
 
 The site code lives in the private `demo-sites` repo. When replacing a photo, give the new file a new name so the CDN does not serve the old copy.
