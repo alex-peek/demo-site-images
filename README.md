@@ -1,7 +1,13 @@
-# S & S Landscaping: website photos
+# Demo site images
 
-Public photos for the S & S Landscaping website, served through jsDelivr:
+Public photos for the demo and client websites, served through jsDelivr. One folder per industry, then one per business:
 
-`https://cdn.jsdelivr.net/gh/alex-peek/sands-site-images@main/img/<file>`
+`https://cdn.jsdelivr.net/gh/alex-peek/demo-site-images@main/<industry>/<business>/<file>`
 
-The site code lives in a separate private repo. When replacing a photo, give the new file a new name so the CDN does not serve the old copy.
+For example: `https://cdn.jsdelivr.net/gh/alex-peek/demo-site-images@main/landscaping/ss-landscaping/hero.webp`
+
+| Folder | Business |
+|---|---|
+| `landscaping/ss-landscaping/` | S & S Landscaping Service LLC (Bernville, PA) |
+
+The site code lives in the private `demo-sites` repo. When replacing a photo, give the new file a new name so the CDN does not serve the old copy.
