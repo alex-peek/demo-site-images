@@ -9,5 +9,6 @@ For example: `https://cdn.jsdelivr.net/gh/alex-peek/demo-site-images@main/landsc
 | Folder | Business |
 |---|---|
 | `landscaping/ss-landscaping/` | S&S Landscaping Service LLC (Bernville, PA) |
+| `pool-service/so-flow-pool-services/` | So Flow Pool Services LLC (Boca Raton, FL) |
 
 The site code lives in the private `demo-sites` repo. When replacing a photo, give the new file a new name so the CDN does not serve the old copy.
